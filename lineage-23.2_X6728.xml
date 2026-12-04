@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="guthib" fetch="https://github.com/" />
+
+  <!-- Infinix X6728 -->
+  <project name="Voltarity/android_device_infinix_X6728" path="device/infinix/X6728" remote="guthib" revision="lineage-23.2" />
+  <project name="Voltarity/android_device_infinix_X6728-kernel" path="device/infinix/X6728-kernel" remote="guthib" revision="sixteen" />
+  <project name="Voltarity/android_vendor_infinix_X6728" path="vendor/infinix/X6728" remote="guthib" revision="lineage-23.2" />
+
+  <!-- IMS Stack -->
+  <remove-project path="vendor/mediatek/ims" optional="true" />
+  <project path="vendor/mediatek/ims" name="MillenniumOSS/android_vendor_mediatek_ims" remote="guthib" revision="sixteen-oem" />
+
+  <!-- MediaTek Stuff -->
+  <remove-project path="hardware/mediatek" optional="true" />
+  <project path="hardware/mediatek" name="MillenniumOSS/android_hardware_mediatek" remote="guthib" revision="sixteen" />
+  <remove-project path="device/mediatek/sepolicy_vndr" optional="true" />
+  <project path="device/mediatek/sepolicy_vndr" name="MillenniumOSS/android_device_mediatek_sepolicy_vndr" remote="guthib" revision="sixteen-qpr2-rebase" />
+</manifest>
