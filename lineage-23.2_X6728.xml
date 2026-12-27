@@ -13,7 +13,7 @@
 
   <!-- MediaTek Stuff -->
   <remove-project path="hardware/mediatek" optional="true" />
-  <project path="hardware/mediatek" name="MillenniumOSS/android_hardware_mediatek" remote="guthib" revision="sixteen" />
+  <project path="hardware/mediatek" name="Voltarity/android_hardware_mediatek" remote="guthib" revision="sixteen" />
   <remove-project path="device/mediatek/sepolicy_vndr" optional="true" />
   <project path="device/mediatek/sepolicy_vndr" name="MillenniumOSS/android_device_mediatek_sepolicy_vndr" remote="guthib" revision="sixteen-qpr2-rebase" />
 </manifest>
